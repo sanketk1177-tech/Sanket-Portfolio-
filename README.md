@@ -1,20 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sanket Kadav – SEO Specialist Portfolio</title>
-<style>
-:root{--bg:#fafaf7;--card:#fff;--ink:#16181d;--mute:#5d636e;--line:#e4e4de;--acc:#0b7a5a;--accbg:#e3f4ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111315;--card:#1a1d20;--ink:#eceae4;--mute:#9aa0a8;--line:#2a2e33;--acc:#4fd1a5;--accbg:#173128;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111315;--card:#1a1d20;--ink:#eceae4;--mute:#9aa0a8;--line:#2a2e33;--acc:#4fd1a5;--accbg:#173128;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.w{max-width:1000px;margin:0 auto;padding:0 20px}
-nav{display:flex;gap:18px;justify-content:space-between;align-items:center;padding:18px 0;flex-wrap:wrap}
-nav b{font-size:17px}nav div{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:var(--acc)}
-.hero{padding:56px 0 40px}
-.tag{display:inline-block;background:var(--accbg);color:var(--acc);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600}
 h1{font-size:clamp(34px,6vw,58px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.02em}
 h1 span{color:var(--acc)}
 .lead{font-size:19px;color:var(--mute);max-width:640px}
