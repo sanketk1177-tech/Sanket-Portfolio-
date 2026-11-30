@@ -1,4 +1,4 @@
-h1{font-size:clamp(34px,6vw,58px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.02em}
+<!--h1{font-size:clamp(34px,6vw,58px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.02em}
 h1 span{color:var(--acc)}
 .lead{font-size:19px;color:var(--mute);max-width:640px}
 .btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
@@ -27,7 +27,7 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
 </style>
 </head>
 <body>
-<div class="w">
+<div class="w">-->
 <nav><b>Sanket Kadav</b><div><a href="#work">Case studies</a><a href="#dealer">Dealerships</a><a href="#skills">Skills</a><a href="#exp">Experience</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero">
