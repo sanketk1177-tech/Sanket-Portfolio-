@@ -148,7 +148,7 @@ footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--mute);fo
 <section id="contact">
 <h2>Let’s work together</h2>
 <p class="sub">Open to SEO and GEO roles and strategy projects.</p>
-<div class="btns"><a class="btn p" href="mailto:sanketk1177@gmail.com">Email me</a><a class="btn" href="www.linkedin.com/in/sanket-kadav-5bb078349" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="btns"><a class="btn p" href="mailto:sanketk1177@gmail.com">Email me:sanketk1177@gmail.com</a><a class="btn"> <href="www.linkedin.com/in/sanket-kadav-5bb078349" target="_blank" rel="noopener">LinkedIn</a></div>
 </section>
 </div>
 <footer><div class="w">© Sanket Kadav · SEO Specialist · Pune, India</div></footer>
